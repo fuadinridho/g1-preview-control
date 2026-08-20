@@ -1,0 +1,57 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary data
+logs/
+*.log
+*.csv
+
+# Genesis simulator cache
+.genesis/
+.cache/
+
+# Jupyter notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Large files and backups
+*.bak
+*.backup
+*_bk.py
+*.old
+
+# Analysis and debug scripts
+analyze_*.py
+check_*.py
+fix_*.py
+calculate_*.py
+find_*.py
+test_*.py
+dof_*.py
+
+# Documentation (if you want to keep it minimal)
+# Uncomment if you don't want to include docs
+# *.md
+
+# Unitree robot description (keep the URDF but exclude extras)
+# g1_description/
