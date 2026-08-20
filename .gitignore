@@ -49,9 +49,11 @@ find_*.py
 test_*.py
 dof_*.py
 
-# Documentation (if you want to keep it minimal)
-# Uncomment if you don't want to include docs
-# *.md
+# Documentation (keep only README.md)
+CLAUDE.md
+GITHUB_GUIDE.md
+*.md
+!README.md
 
 # Unitree robot description (keep the URDF but exclude extras)
 # g1_description/
